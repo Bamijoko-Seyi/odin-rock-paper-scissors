@@ -3,10 +3,31 @@ let computerScore  = 0;
 let computerChoice = "";
 let humanChoice = "";
 
-playGame()
+const rockButton = document.querySelector("#rock-button");
+const paperButton = document.querySelector("#paper-button");
+const scissorsButton = document.querySelector("#scissors-button");
+const humanScoreText = document.querySelector("#human-score-text");
+const botScoreText = document.querySelector("#bot-score-text");
+const descriptionText = document.querySelector("#description-text");
+
+rockButton.addEventListener("click", () => {
+  let computerChoice = getComputerChoice()
+  playRound("rock", computerChoice)
+});
+
+paperButton.addEventListener("click", () => {
+  let computerChoice = getComputerChoice()
+  playRound("paper", computerChoice)
+});
+
+scissorsButton.addEventListener("click", () => {
+  let computerChoice = getComputerChoice()
+  playRound("scissors", computerChoice)
+});
+
 
 function getComputerChoice (){
-    let options = ["Rock", "Paper", "Scissors"];
+    let options = ["rock", "paper", "scissors"];
     selectedChoice = options[Math.floor(Math.random() * 3)];
     return selectedChoice;
 }
@@ -18,15 +39,10 @@ function getHumanChoice() {
 
 function playRound(humanChoice, computerChoice){
     let result = ""
-    validChoices = ["rock","paper","scissors"]
-    while (!validChoices.includes(humanChoice)){
-        alert("Please enter a valid input")
-        console.log("Please enter a valid input")
-        humanChoice = getHumanChoice()
-    }
 
     if (humanChoice.toLowerCase() === computerChoice.toLowerCase()){
         result = "It's a draw! No one Wins!"
+        descriptionText.textContent = result
         console.log(result)
         return
     }
@@ -63,6 +79,9 @@ function playRound(humanChoice, computerChoice){
             result = "You lose! Rock beats Scissors"
         }
     }
+    descriptionText.textContent = result
+    humanScoreText.textContent = "Current Human Score:" + humanScore
+    botScoreText.textContent = "Current Bot Score:" + computerScore
     console.log(result)
 
 

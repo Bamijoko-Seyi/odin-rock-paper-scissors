@@ -1,0 +1,24 @@
+body {
+    display: flex;
+    justify-content: center;  /* Centers horizontally */
+    align-items: center;      /* Centers vertically */
+    min-height: 100vh;        /* Full viewport height */
+    margin: 0;                /* Remove default body margin */
+}
+
+.score-container{
+    display: flex;
+    justify-content: center;  /* Centers horizontally */
+    align-items: center;      /* Centers vertically */
+    margin: 0;                /* Remove default body margin */
+
+}
+
+.main-container{
+    display: flex;
+    justify-content: center;  /* Centers horizontally */
+    align-items: center;      /* Centers vertically */
+    min-height: 100vh;        /* Full viewport height */
+    margin: 0;                /* Remove default body margin */
+    flex-direction: column;
+}
