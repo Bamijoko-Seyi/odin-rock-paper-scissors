@@ -4,6 +4,7 @@ body {
     align-items: center;      /* Centers vertically */
     min-height: 100vh;        /* Full viewport height */
     margin: 0;                /* Remove default body margin */
+    font-family: Roboto, sans-serif;
 }
 
 .score-container{
@@ -11,7 +12,37 @@ body {
     justify-content: center;  /* Centers horizontally */
     align-items: center;      /* Centers vertically */
     margin: 0;                /* Remove default body margin */
+    gap: 64px;
 
+}
+
+.button-container{
+    display: flex;
+    justify-content: center;  /* Centers horizontally */
+    align-items: center;      /* Centers vertically */
+    margin: 0;                /* Remove default body margin */
+    gap: 64px;
+}
+
+#image-container{
+    display: flex;
+    justify-content: center;  /* Centers horizontally */
+    align-items: center;      /* Centers vertically */
+    margin: 0;                /* Remove default body margin */
+    gap: 64px;
+}
+
+img{
+    margin-top: 32px;
+    width: 100px;
+    height: 100px;
+}
+
+
+
+.button{
+    margin-top: 32px;
+    padding: 16px 32px 16px 32px;
 }
 
 .main-container{
